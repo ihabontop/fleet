@@ -4,4 +4,6 @@ Re-testing with 255-character names, the data used in #56390, I measured that th
 
 This goes one step beyond the snippet in the issue. If you prefer to keep this PR minimal, I will drop that commit and propose it separately. The numbers, the limits and the new screenshots are in the description.
 
+CI: `Run Scorecard on PR` failed on this commit before it reached the code. Its install step got no version from the GitHub API, so the Scorecard download returned 404. The other 23 checks finished without a failure. I cannot re-run it from a fork.
+
 > Posted with Claude Code on behalf of the PR author.
